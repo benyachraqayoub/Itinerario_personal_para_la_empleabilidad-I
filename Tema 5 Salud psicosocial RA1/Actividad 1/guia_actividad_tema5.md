@@ -14,7 +14,7 @@
 * **TODOS (A la vez):** "¡Hola!"
 * **Persona A:** "Hoy es 5 de noviembre de 2026. Somos alumnos de Formación Profesional en el centro Digitech."
 * **Persona B:** "Estamos realizando la evidencia del RA1 de IPE I: la Evaluación de Riesgos Psicosociales y Plan de Bienestar."
-* **Persona C:** "Vamos a analizar un caso de Tecnoestrés e Hiperconexión provocado por el uso intensivo de laptops y pantallas en el aula."
+* **Persona C:** "Vamos a analizar un caso de Tecno estrés e Hiper conexión provocado por el uso intensivo de laptops y pantallas en el aula."
 
 *(Los tres se separan y se colocan en sus respectivas posiciones de rol).*
 
