@@ -37,9 +37,11 @@ La introducción no pertenece a ninguna evaluación.
 
 ### Evaluación 2
 
+El proyecto integrador reúne los temas 6 a 13. Puedes abrir el PDF directamente desde la fila del proyecto.
+
 | Unidad / Bloque | Material Teórico | Actividad |
 | :--- | :--- | :--- |
-| **Tema 6: Relación Laboral** | [📄 Apuntes Tema 6](Evaluaci%C3%B3n%202/Tema%206%20Relacion%20laboral%20RA6/Tema%206%20Relacion%20laboral.pdf) | Se entrega mediante el proyecto único de la evaluación 2. |
+| **Tema 6: Relación Laboral** | [📄 Apuntes Tema 6](Evaluaci%C3%B3n%202/Tema%206%20Relacion%20laboral%20RA6/Tema%206%20Relacion%20laboral.pdf) | — |
 | **Tema 7: Tipos de contrato** | [📄 Apuntes Tema 7](Evaluaci%C3%B3n%202/Tema%207%20Tipos%20de%20contrato/Tema%207%20Tipos%20de%20contrato.pdf) | — |
 | **Tema 8: Modificación, suspensión y extinción** | [📄 Apuntes Tema 8](Evaluaci%C3%B3n%202/Tema%208%20Modificacion%20suspension%20extincion/Tema%208%20Modificacion%20suspension%20extincion.pdf) | — |
 | **Tema 9: Salario y nómina** | [📄 Apuntes Tema 9](Evaluaci%C3%B3n%202/Tema%209%20Salario%20y%20nomina/Tema%209%20Salario%20y%20nomina.pdf) | — |
@@ -47,7 +49,7 @@ La introducción no pertenece a ninguna evaluación.
 | **Tema 11: Jornada laboral** | [📄 Apuntes Tema 11](Evaluaci%C3%B3n%202/Tema%2011%20Jornada%20laboral/Tema%2011%20Jornada%20laboral.pdf) | — |
 | **Tema 12: Negociación colectiva** | [📄 Apuntes Tema 12](Evaluaci%C3%B3n%202/Tema%2012%20Negociacion%20colectiva/Tema%2012%20Negociacion%20colectiva.pdf) | — |
 | **Tema 13: Nuevos entornos** | [📄 Apuntes Tema 13](Evaluaci%C3%B3n%202/Tema%2013%20Nuevos%20entornos/Tema%2013%20Nuevos%20entornos.pdf) | — |
-| **Proyecto de la Evaluación 2** | [📁 Proyecto único](Evaluaci%C3%B3n%202/Proyecto%20Evaluacion%202/README.md) — integra los contenidos de todos los temas de la evaluación 2. | Actividad única sin vídeos individuales. |
+| **Proyecto de la Evaluación 2** | [📄 Tarea integradora: Expediente de una vida laboral (RA3)](Evaluaci%C3%B3n%202/Proyecto%20Evaluacion%202/Tarea%20integradora%20%C2%B7%20Expediente%20de%20una%20vida%20laboral%20%28RA3%29.pdf) · [📁 Información del proyecto](Evaluaci%C3%B3n%202/Proyecto%20Evaluacion%202/README.md) | Integra los temas 6 a 13. |
 
 ---
 
